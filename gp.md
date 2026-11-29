@@ -2,7 +2,7 @@
 
 **First Place, Data for Good Hackathon 2026, Queen's University Belfast**
 
-Team: Kalyani Sanjay Kolthay (team lead and lead presenter), Ria Goel, Benjamin Gracey, Srabasti Barai and Tanmay Gupta
+Team: Kalyani Sanjay Kolthay (lead presenter), Ria Goel, Benjamin Gracey, Srabasti Barai and Tanmay Gupta
 
 ## Overview
 
